@@ -1,0 +1,3 @@
+numpy==1.21.1
+alfabet==0.4.1
+tensorflow
