@@ -3,3 +3,9 @@ pandas
 rdkit
 matplotlib
 datasets
+torch
+transformers
+sentencepiece==0.2.0
+protobuf
+accelerate
+tqdm
