@@ -178,3 +178,5 @@ data/
 data.zip
 submission.zip
 submit.csv
+catboost_info/
+models/
