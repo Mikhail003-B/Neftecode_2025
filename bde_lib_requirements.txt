@@ -5,3 +5,6 @@ rdkit
 matplotlib
 mordred
 xgboost
+scikit-learn
+catboost
+deap

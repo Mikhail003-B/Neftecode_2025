@@ -11,3 +11,7 @@ accelerate
 tqdm
 mordred
 xgboost
+scikit-learn
+catboost
+deap
+einops
