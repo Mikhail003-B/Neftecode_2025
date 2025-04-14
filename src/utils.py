@@ -66,7 +66,8 @@ def all_rools_valid(smiles_str) -> bool:
         mol_weight(smiles_str) <= 1000 and \
         only_allowed_atoms(smiles_str) and \
         log_p(smiles_str) > 1 and \
-        '@' not in smiles_str
+        '@' not in smiles_str and \
+        '.' not in smiles_str
     
 
 
